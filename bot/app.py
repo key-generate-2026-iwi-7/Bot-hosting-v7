@@ -62,8 +62,8 @@ except ValueError:
     logger.error("OWNER_ID or ADMIN_ID must be valid integers!")
     raise
 
-YOUR_USERNAME = YOUR_USERNAME or '@OLD-STUDIO'
-UPDATE_CHANNEL = UPDATE_CHANNEL or 'https://t.me/YourChannel'
+YOUR_USERNAME = YOUR_USERNAME or '@animefreeking'
+UPDATE_CHANNEL = UPDATE_CHANNEL or 'https://t.me/python_hosting_py'
 YOUTUBE_CHANNEL = 'https://www.youtube.com/@py_bot_hosting_update'
 CHANNEL_USERNAME = '@' + UPDATE_CHANNEL.rstrip('/').split('/')[-1]
 
